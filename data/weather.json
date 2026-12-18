@@ -13,25 +13,25 @@
   ],
   "base": "stations",
   "main": {
-    "temp": 7.7,
-    "feels_like": 4.89,
-    "temp_min": 6.69,
-    "temp_max": 8.39,
-    "pressure": 989,
-    "humidity": 81,
-    "sea_level": 989,
-    "grnd_level": 989
+    "temp": 7.6,
+    "feels_like": 4.18,
+    "temp_min": 6.67,
+    "temp_max": 7.93,
+    "pressure": 985,
+    "humidity": 83,
+    "sea_level": 985,
+    "grnd_level": 986
   },
   "visibility": 10000,
   "wind": {
-    "speed": 4.6,
-    "deg": 186,
-    "gust": 7.96
+    "speed": 6.04,
+    "deg": 172,
+    "gust": 10.66
   },
   "clouds": {
-    "all": 51
+    "all": 83
   },
-  "dt": 1797619165,
+  "dt": 1797636166,
   "sys": {
     "type": 2,
     "id": 2096686,
@@ -43,5 +43,5 @@
   "id": 2633771,
   "name": "Wisbech",
   "cod": 200,
-  "_last_updated_utc": "2026-12-18T18:39:25.842Z"
+  "_last_updated_utc": "2026-12-18T23:22:46.841Z"
 }
