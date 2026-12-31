@@ -5,33 +5,33 @@
   },
   "weather": [
     {
-      "id": 800,
-      "main": "Clear",
-      "description": "clear sky",
-      "icon": "01n"
+      "id": 801,
+      "main": "Clouds",
+      "description": "few clouds",
+      "icon": "02d"
     }
   ],
   "base": "stations",
   "main": {
-    "temp": 3.11,
-    "feels_like": -0.98,
-    "temp_min": 2,
-    "temp_max": 3.34,
-    "pressure": 991,
+    "temp": 4.44,
+    "feels_like": 0.02,
+    "temp_min": 4,
+    "temp_max": 5.63,
+    "pressure": 992,
     "humidity": 84,
-    "sea_level": 991,
-    "grnd_level": 991
+    "sea_level": 992,
+    "grnd_level": 992
   },
   "visibility": 10000,
   "wind": {
-    "speed": 4.9,
-    "deg": 234,
-    "gust": 8.52
+    "speed": 6.41,
+    "deg": 250,
+    "gust": 11.75
   },
   "clouds": {
-    "all": 3
+    "all": 20
   },
-  "dt": 1798683134,
+  "dt": 1798718242,
   "sys": {
     "type": 2,
     "id": 2096686,
@@ -43,5 +43,5 @@
   "id": 2633771,
   "name": "Wisbech",
   "cod": 200,
-  "_last_updated_utc": "2026-12-31T02:12:14.691Z"
+  "_last_updated_utc": "2026-12-31T11:57:22.170Z"
 }
